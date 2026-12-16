@@ -306,6 +306,12 @@ Metallic Earth meets all technical and design requirements established for the *
 
 ## License & Acknowledgments
 
+### License
+
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for the full text.
+
+### Acknowledgments
+
 - **Challenge**: NASA Space Apps Challenge 2026.
 - **Creator**: Robert David Zorrilla Taveras & Team.
 - **Data & Imagery**: Scientific mission records courtesy of NASA / NSSDC.
